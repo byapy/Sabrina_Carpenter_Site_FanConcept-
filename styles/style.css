@@ -973,6 +973,24 @@ body{
     }
 }
 
+@media (width < 200px){
+    .product-actions{
+        flex-wrap: wrap;
+    }
+
+    .product-actions form{
+        flex-basis: 100%;
+    }
+
+    .product-actions .shop-cart-button{
+        flex: 0 0 100%;
+        max-width: 100%;
+        padding-inline: 4px;
+        font-size: 0.875rem;
+        white-space: nowrap;
+    }
+}
+
 @media (max-width: 410px){
     .main-header,
     .shop-main-header{
