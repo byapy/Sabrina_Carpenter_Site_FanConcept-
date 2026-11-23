@@ -9,6 +9,7 @@
         "sourceMap": true
     },
     "include": [
-        "src/ts/**/*.ts"
+        "src/ts/**/*",
+        "src/types/**/*"
     ]
 }

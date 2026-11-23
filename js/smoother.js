@@ -7,5 +7,4 @@ const smoother = window.ScrollSmoother.create({
     effects: true,
     smoothTouch: 0.1
 });
-export {};
 //# sourceMappingURL=smoother.js.map
