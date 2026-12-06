@@ -168,7 +168,7 @@ try {
             </div>
         </header>
         <div id="smooth-content">
-                    <main class="shop-main min-[680px]:!rounded-xl" id="">
+                    <main class="shop-main min-[680px]:rounded-xl" id="">
             
             <section class="shop-feed select-none" id="">
                 <?php if ($cartError !== ''): ?>
