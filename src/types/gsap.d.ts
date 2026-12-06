@@ -23,8 +23,9 @@ declare global {
         };
     };
 
-    function imagesLoaded(
-        element: HTMLElement,
-        callback: () => void
-    ): void;
+    interface ImagesLoadedInstance {
+        on(event: "progress", callback: () => void): ImagesLoadedInstance;
+    }
+
+    function imagesLoaded(element: HTMLElement): ImagesLoadedInstance;
 }

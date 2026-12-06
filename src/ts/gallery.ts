@@ -4,32 +4,7 @@ export {};
 
 const gsapInstance = window.gsap;
 const scrollTriggerPlugin = window.ScrollTrigger;
-
 gsapInstance.registerPlugin(scrollTriggerPlugin);
-
-const galleryItems = document.querySelectorAll<HTMLElement>(".gallery-item");
-
-galleryItems.forEach((item) => {
-
-    gsapInstance.fromTo(item,
-        {
-            y: 70,
-            autoAlpha: 0
-        },
-        {
-            y: 0,
-            autoAlpha: 1,
-            duration: 1,
-            ease: "power3.out",
-            scrollTrigger: {
-                trigger: item,
-                start: "top 85%",
-                toggleActions: "play none none none"
-            }
-        }
-    );
-
-});
 
 const galeria = document.querySelector<HTMLElement>('.images-gallery');
 if (!galeria) {
@@ -45,6 +20,46 @@ const masonry = new Masonry(galeria, {
 
 });
 
-imagesLoaded(galeria, () => {
-    masonry.layout();
+const galleryItems = document.querySelectorAll<HTMLElement>(".gallery-item");
+galleryItems.forEach((item) => {
+    const image = item.querySelector<HTMLImageElement>("img");
+    if (!image) return;
+
+    const edgeFade = gsapInstance.timeline({
+        scrollTrigger: {
+            trigger: item,
+            start: "top bottom",
+            end: "bottom top",
+            scrub: 0.25,
+            invalidateOnRefresh: true
+        }
+    });
+
+    edgeFade.fromTo(image,
+        { opacity: 0.62 },
+        { opacity: 1, duration: 0.16, ease: "none" }
+    ).to(image, {
+        opacity: 1,
+        duration: 0.68,
+        ease: "none"
+    }).to(image, {
+        opacity: 0.62,
+        duration: 0.16,
+        ease: "none"
+    });
+});
+
+masonry.layout();
+scrollTriggerPlugin.refresh();
+
+let layoutScheduled = false;
+imagesLoaded(galeria).on("progress", () => {
+    if (layoutScheduled) return;
+
+    layoutScheduled = true;
+    requestAnimationFrame(() => {
+        layoutScheduled = false;
+        masonry.layout();
+        scrollTriggerPlugin.refresh();
+    });
 });

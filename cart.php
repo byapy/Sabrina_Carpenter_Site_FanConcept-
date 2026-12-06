@@ -145,8 +145,8 @@ try {
         <form id="collection-navigation" method="get" action="cart.php"></form>
         <div class="cart-wish-layout">
             <aside class="sidebar" aria-label="Cart navigation">
-                <button type="submit" form="collection-navigation" name="view" value="cart" class="bg-red-100 border-1 rounded-xs border-black-200 hover:bg-red-300" <?= !$isWishlist ? 'aria-current="page"' : '' ?>>Cart Shop</button>
-                <button type="submit" form="collection-navigation" name="view" value="wishlist" class="bg-red-100 border-1 rounded-xs border-black-200 hover:bg-red-300" <?= $isWishlist ? 'aria-current="page"' : '' ?>>Wishlist</button>
+                <button type="submit" form="collection-navigation" name="view" value="cart" class="bg-red-100 border-1 rounded-xs border-gray-200 hover:bg-red-300" <?= !$isWishlist ? 'aria-current="page"' : '' ?>>Cart Shop</button>
+                <button type="submit" form="collection-navigation" name="view" value="wishlist" class="bg-red-100 border-1 rounded-xs border-gray-200 hover:bg-red-300" <?= $isWishlist ? 'aria-current="page"' : '' ?>>Wishlist</button>
             </aside>
 
             <section class="contenido-switch rounded-md" aria-label="<?= $isWishlist ? 'Wishlist items' : 'Shopping cart items' ?>">
