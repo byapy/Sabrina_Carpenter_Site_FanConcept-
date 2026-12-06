@@ -51,7 +51,7 @@ body{
     display: flex;
     flex-direction: column;
     overflow-x: hidden;
-    background-image: url(../src/images/sabrina-hero-banner.webp);
+    background-image: url(../src/images/hero-banner-navidad.jpg);
     background-size: cover;
     background-position: center;
 }

@@ -818,6 +818,9 @@
     .min-\[680px\]\:\!rounded-xl {
       border-radius: var(--radius-xl) !important;
     }
+    .min-\[680px\]\:rounded-xl {
+      border-radius: var(--radius-xl);
+    }
   }
   @media (width >= 40rem) {
     .sm\:w-auto {
