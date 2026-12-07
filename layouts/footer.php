@@ -40,7 +40,7 @@
                     </svg>
                     <a  class="footer-social-links" href="https://www.youtube.com/channel/UCPKWE1H6xhxwPlqUlKgHb_w" target="_blank" rel="noopener noreferrer">YouTube</a>
                 </li>
-            </ul>
+        </ul>
     </div>
     <div>
         <h2 class=" font-semibold tracking-tight">Stay Together</h2>

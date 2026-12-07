@@ -1,5 +1,5 @@
 <?php
-
+require_once __DIR__ . '/config/cache.php';
 require_once __DIR__ . '/repositories/GalleryRepository.php';
 
 $images = GalleryRepository::getGalleryImages();

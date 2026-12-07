@@ -17,14 +17,15 @@ document.querySelectorAll<HTMLElement>(".main-nav").forEach((nav) => {
     if (!toggle) {
         return;
     }
-    gsap.fromTo(".nav-items-list",{
-        x: -40,
-        opacity: 0,
-    },{
-        opacity: 1,
-        x:0
+    if (window.gsap) {
+        window.gsap.fromTo(menu, {
+            x: -40,
+            opacity: 0,
+        }, {
+            opacity: 1,
+            x: 0,
+        });
     }
-    );
     const closeMenu = (): void => {
         nav.classList.remove("is-open");
         toggle.setAttribute("aria-expanded", "false");
