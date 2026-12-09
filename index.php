@@ -21,6 +21,7 @@ require_once __DIR__ . '/config/cache.php';
         ?>
     </header>
     <main class="page-content">
+
         <h1 id="h1-title">Sabrina Carpenter</h1>
         <h2 id="h2-title">"Man´s Best Friend" Out Now</h2>
         <p class="hero-p">Stream Now!</p>
@@ -36,6 +37,7 @@ require_once __DIR__ . '/config/cache.php';
 
     <script src="js/vendor/gsap.min.js"></script>
     <script src="js/vendor/Flip.min.js"></script>
+    <script src="js/hero-slideshow.js"></script>
     <script type="module" src="js/navigation.js"></script>
 </body>
 </html>

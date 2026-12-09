@@ -6,9 +6,9 @@
     </button>
     <ul class="nav-items-list" id="primary-navigation">
         <li><a class="main-nav-link text-shadow-lg/30" href="index.php">Home</a></li>
-        <li><a class="main-nav-link text-shadow-lg/30" href="music.php">Music</a></li>
+        <li><a class="main-nav-link text-shadow-lg/30" href="#">Music</a></li>
         <li><a class="main-nav-link text-shadow-lg/30" href="gallery.php">Gallery</a></li>
-        <li><a class="main-nav-link text-shadow-lg/30" href="tour.php">Tour</a></li>
+        <li><a class="main-nav-link text-shadow-lg/30" href="#">Tour</a></li>
         <li><a class="main-nav-link text-shadow-lg/30" href="shop.php">Shop</a></li>
     </ul>
 </nav>

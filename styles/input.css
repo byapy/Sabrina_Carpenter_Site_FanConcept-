@@ -8,4 +8,11 @@
     --font-nav: "Playfair Display", serif;
     --font-title: "Cormorant Garamond", serif;
     --color-nav-text: #ffffff;
+
+}
+
+@layer utilities {
+    .bg-footer-gradient {
+        @apply bg-gradient-to-l from-[#35141E] to-[#2B1018];
+    }
 }

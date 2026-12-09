@@ -1,14 +1,19 @@
 
-<div class="grid grid-cols-3 grid-rows-[auto_minmax(180px,auto)_minmax(60px,auto)] gap-x-4 gap-y-6 main-footer">
-    <div class="col-span-3 footer-brand ">
-        <h2 class="text-5xl font-semibold tracking-tight">Sabrina Carpenter</h2>
+<div class="main-footer bg-footer-gradient
+            grid grid-cols-2 lg:grid-cols-3
+            gap-x-6 sm:gap-x-12 gap-y-10
+            px-4 sm:px-6 md:px-12 lg:px-20
+            py-12 md:py-16
+            ">
+    <div class="col-span-full footer-brand ">
+        <h2 class="text-4xl sm:text-5xl font-semibold tracking-tight font-nav">Sabrina Carpenter</h2>
         <p class="text-sm">Fan Concept Site</p>
         <hr class="border-0 h-px bg-white/20">
     </div>
     
-    <div>
-        <h2 class=" font-semibold tracking-tight">Explore</h2>
-        <ul class="text-md ml-4 list-none">
+    <div class="min-w-0">
+        <h2 class=" font-semibold tracking-tight ">EXPLORE</h2>
+        <ul class="text-md ml-4 list-none font-nav">
             <li> <a href="index.php">Home</a>           </li>
             <li> <a href="">Music</a>                   </li>
             <li> <a href="gallery.php">Gallery</a>      </li>
@@ -16,44 +21,56 @@
             <li> <a href="#">Shop</a>                   </li>
         </ul>
     </div>
-    <div>
-        <h2 class=" font-semibold tracking-tight">Follow</h2>
-        <ul class="social-network">
-                
-                <li class="social-item">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="white" class="bi bi-instagram" viewBox="0 0 16 16">
-                        <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/>
-                    </svg>
-                    <a  class="footer-social-links" href="https://www.instagram.com/sabrinacarpenter/" target="_blank" rel="noopener noreferrer">Instagram</a>   
-                </li>
-
-                <li class="social-item">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="white" class="bi bi-facebook" viewBox="0 0 16 16">
-                        <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/>
-                    </svg>
-                    <a  class="footer-social-links" href="https://www.facebook.com/sabrinacarpenter/?locale=es_LA" target="_blank" rel="noopener noreferrer">Facebook</a>
-                </li>
-
-                <li class="social-item">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="white" class="bi bi-youtube" viewBox="0 0 16 16">
-                        <path d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z"/>
-                    </svg>
-                    <a  class="footer-social-links" href="https://www.youtube.com/channel/UCPKWE1H6xhxwPlqUlKgHb_w" target="_blank" rel="noopener noreferrer">YouTube</a>
-                </li>
+    <div class="min-w-0">
+        <h2 class=" font-semibold tracking-tight">ABOUT </h2>
+        <ul>
+            <li> <a href="#">About Sabrina</a></li>
+            <li> <a href="#">Discography</a></li>
+            <li> <a href="#">Career</a></li>
+            <li> <a href="#">Awards</a></li>
+            <li> <a href="">FAQ</a></li>
         </ul>
     </div>
-    <div>
+    <div class="min-w-0">
         <h2 class=" font-semibold tracking-tight">Stay Together</h2>
-        <form action="" method="post">
-            <label for="">Email</label>
-            <input type="email" name="" id="" class="bg-white">
+        <form action="" method="post" class="footer-email-form">
+            <label for="footer-email">Email</label>
+            <input type="email" name="" id="footer-email" class="footer-email-input" placeholder="you@example.com">
+            <button type="submit" class="footer-email-submit">Subscribe</button>
         </form>
         
         
     </div>
-    <div class="col-span-3 ">
-        <hr class="border-0 h-px bg-white/20">
-        <p class="footer-copy">© 2026 Sabrina Carpenter Fan Concept. All rights reserved.</p>
-        <p class="footer-copy">Fan-made concept website. Not affiliated with Sabrina Carpenter or her official team.</p>
+    
+    <div class="col-span-full mt-6">
+        <hr class="border-[#50303A] mb-3">
+        <div class="disclaimer-social-media flex flex-col items-center gap-4 sm:flex-row sm:justify-between">
+            <p class="footer-copy text-center font-title">Fan-made concept website. Not affiliated with Sabrina Carpenter or her official team.</p>
+            <ul class="flex items-center gap-4">
+                <li class="flex items-center gap-4">
+                    <a href="https://www.facebook.com/sabrinacarpenter/" class="w-6 h-6 flex items-center justify-center">
+                        <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg " class="w-full h-full" fill="currentColor"><title>Facebook</title><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg>
+                    </a>
+
+
+                    <a href="https://x.com/SabrinaAnnLynn" class="w-6 h-6 flex items-center justify-center">
+                        <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="w-full h-full" fill="currentColor"><title>X</title><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg>
+                    </a>
+
+
+                    <a href="https://www.youtube.com/@sabrinacarpenter" class="w-6 h-6 flex items-center justify-center">
+                        <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="w-full h-full" fill="currentColor"><title>YouTube</title><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                    </a>
+
+                    <a href="https://open.spotify.com/artist/74KM79TiuVKeVCqs8QtB0B" class="w-6 h-6 flex items-center justify-center">
+                        <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="w-full h-full" fill="currentColor"><title>Spotify</title><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
+                    </a>
+                </li>
+            </ul>
+
+        </div>
+        <p class="footer-copy text-center font-title">© 2026 Sabrina Carpenter Fan Concept. All rights reserved.</p>
+        
     </div>
+
 </div>
